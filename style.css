@@ -78,6 +78,7 @@ section {
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
     border: 2px solid #362307;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
 }
 
 .notebook {
@@ -88,6 +89,7 @@ section {
     color: #784901;
     border-left: 6px solid #976123;
     padding: 34px 16px 20px 22px;
+    border-radius: 0px 10px 10px 0px;
     transform: rotate(-3deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
 }
@@ -107,7 +109,7 @@ article,
 figure {
     margin: 0;
     padding: 8px;
-    background: #fffdf8;
+    /* background: #fffdf8; */
 }
 
 article h2,
@@ -157,6 +159,11 @@ figcaption {
     z-index: 1;
     border: 5px #362307;
     transition: all 0.55s;
+    background-color: #362307;
+    color: #ffd596;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
 }
 
 #top-drawer {
@@ -168,15 +175,37 @@ figcaption {
 }
 
 #top-drawer:hover {
-    transform: translateY(-100px);
+    transform: translateY(-120px);
+}
+
+#bottom-drawer {
+    bottom: -44px;
+    left: 80px;
+    width: 300px;
+    height: 205px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(150px);
 }
 
 #left-drawer {
-    top: 25px;
+    top: 50px;
     left: -20px;
-    padding-top: 30px;
+    padding-left: 25px;
 }
 
 #left-drawer:hover {
-    transform: translateX(-100px) rotate(-8deg);
+    transform: translateX(-100px);
+}
+
+#right-drawer {
+    top: 50px;
+    left: 335px;
+    width: 150px;
+    padding-right: 25px;
+}
+
+#right-drawer:hover {
+    transform: translateX(120px);
 }
